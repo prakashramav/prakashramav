@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/prakashramav/prakashramav/main/assets/profile-terminal-v2.svg" alt="Terminal-style developer profile" />
+<img width="100%" src="https://raw.githubusercontent.com/prakashramav/prakashramav/10e7f51b2bc63b35fda47577f29497b457b0a59f/assets/profile-terminal-v2.svg" alt="Terminal-style developer profile" />
 </div>
 
 <div align="center">
