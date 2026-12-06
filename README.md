@@ -18,93 +18,14 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a Computer Science undergraduate focused on **Agentic AI Engineering, Generative AI, and Full-Stack Development**. I build systems where specialized agents plan, use tools, validate results, recover from failures, and escalate sensitive actions to humans when needed.
+Computer Science undergraduate building **Agentic AI systems and full-stack applications**. My focus is stateful agent orchestration, tool integration, retrieval, and reliable execution with human oversight.
 
-- 🤖 Built **four multi-agent systems** for enterprise operations, software engineering, customer support, and deep research.
-- 🧠 Interested in **LLM orchestration, agentic workflows, RAG, tool calling, and evaluation**.
-- 🛡️ Focus on reliable agents with **human-in-the-loop approvals, least-privilege tools, sandboxing, and audit trails**.
-- 🌐 Build end-to-end products with **FastAPI, Python, Next.js, React, and databases**.
-- 🧩 Solved **150+ DSA problems** across LeetCode and CodeChef.
-- 🎯 Seeking opportunities in **Agentic AI / LLM Engineering**.
+**Open to Agentic AI, LLM Engineering and Full-Stack internships.**
 
-## 🧠 Generative AI & Agentic AI Skills
+## Featured Agentic AI Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Agent Architecture</h3>
-      <ul>
-        <li>Supervisor / Orchestrator–Worker</li>
-        <li>Plan-and-Execute workflows</li>
-        <li>Reflection and self-correction loops</li>
-        <li>Quality-gated retries and agent handoffs</li>
-        <li>Human-in-the-loop interrupt / resume</li>
-        <li>Stateful checkpointing and memory</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>LLMs & Orchestration</h3>
-      <ul>
-        <li>LangGraph: StateGraph, MemorySaver, interrupt/resume</li>
-        <li>Google Gemini API (Gemini 2.5 Flash)</li>
-        <li>Tool / function calling</li>
-        <li>Model Context Protocol (MCP), JSON-RPC 2.0</li>
-        <li>Familiar with LangChain, CrewAI, AutoGen, OpenAI Agents SDK</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>RAG & Knowledge Retrieval</h3>
-      <ul>
-        <li>Retrieval-Augmented Generation (RAG)</li>
-        <li>pgvector and ChromaDB</li>
-        <li>Hybrid vector + full-text search, Reciprocal Rank Fusion (RRF)</li>
-        <li>Fact verification and citation auditing</li>
-        <li>Retrieval evaluation: Precision@K, MRR</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Safety & Reliability</h3>
-      <ul>
-        <li>Role-Based Access Control (RBAC) and least privilege</li>
-        <li>Prompt-injection defense and untrusted-input handling</li>
-        <li>PII redaction and tamper-evident SHA-256 audit chains</li>
-        <li>Docker sandboxing, rate limits, timeouts, circuit breakers</li>
-        <li>Exponential backoff and human approval gates</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## 🛠️ Technical Skills
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,java" alt="Python, JavaScript, TypeScript and Java" />
-
-**AI / Backend / Frontend**
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,react,nextjs,tailwind" alt="FastAPI, Flask, Node.js, React, Next.js and Tailwind CSS" />
-
-**Databases, DevOps & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,git,github,vercel" alt="PostgreSQL, MongoDB, Redis, Docker, Git, GitHub and Vercel" />
-
-</div>
-
-- **Backend & APIs:** FastAPI, Pydantic, SQLAlchemy, Node.js, REST APIs, Server-Sent Events (SSE), JWT
-- **Data & Observability:** PostgreSQL, Redis, MongoDB, structured logging, Prometheus, KPI dashboards
-- **Testing & Delivery:** pytest, automated golden-scenario benchmarks, Docker, Vercel, Render, Git
-- **Core CS:** Data Structures & Algorithms, OOP, DBMS, Operating Systems, System Design
-
----
-
-## 🚀 Featured Agentic AI Projects
 
 <table>
   <tr>
@@ -141,48 +62,27 @@ I'm a Computer Science undergraduate focused on **Agentic AI Engineering, Genera
   </tr>
 </table>
 
-## 🌐 More Full-Stack & GenAI Projects
+## Selected Full-Stack Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 ResumeAI</h3>
-      <p>AI-assisted resume and career optimization platform for ATS matching, job-description alignment, keyword improvement, and career insights.</p>
-      <a href="https://resumeaii.vercel.app/">Live Demo</a> · <a href="https://github.com/prakashramav/ResumeAI">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎤 Interview-AI</h3>
-      <p>AI mock-interview application with dynamic question generation, answer analysis, structured feedback, and live interview sessions.</p>
-      <a href="https://interviewaii-i.vercel.app/">Live Demo</a> · <a href="https://github.com/prakashramav/Interview-AI">Source Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💼 Recruitment Portal</h3>
-      <p>Full-stack recruitment workflow for job listings, candidate applications, and recruiter/applicant experiences.</p>
-      <a href="https://recruiter-ashen.vercel.app/">Live Demo</a> · <a href="https://github.com/prakashramav/recruiter">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💸 AI Growise</h3>
-      <p>AI-assisted finance application for financial tracking, budgeting insights, and analytics dashboards.</p>
-      <a href="https://growise-ai-finance8.vercel.app/">Live Demo</a> · <a href="https://github.com/prakashramav/growiseAI">Source Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔎 RAG Assistant</h3>
-      <p>Retrieval-augmented assistant project exploring document-grounded question answering.</p>
-      <a href="https://github.com/prakashramav/essistent_rag_assistent">Source Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗣️ Multi-Voice Agent</h3>
-      <p>Voice-agent project exploring conversational interactions and multi-voice experiences.</p>
-      <a href="https://github.com/prakashramav/multi-voice-agent">Source Code</a>
-    </td>
-  </tr>
-</table>
+| Project | What it does | Explore |
+|---|---|---|
+| ResumeAI | AI-assisted resume optimization and job-description matching | [Demo](https://resumeaii.vercel.app/) · [Code](https://github.com/prakashramav/ResumeAI) |
+| Interview-AI | AI mock interviews and structured feedback | [Demo](https://interviewaii-i.vercel.app/) · [Code](https://github.com/prakashramav/Interview-AI) |
+| Recruitment Portal | Job listings and candidate application workflows | [Demo](https://recruiter-ashen.vercel.app/) · [Code](https://github.com/prakashramav/recruiter) |
+| AI Growise | Financial tracking and AI-assisted budgeting insights | [Demo](https://growise-ai-finance8.vercel.app/) · [Code](https://github.com/prakashramav/growiseAI) |
 
-## 📊 GitHub Activity
+## Engineering Focus
+
+| Area | Technologies and practices |
+|---|---|
+| Agentic AI | LangGraph, Gemini, MCP, tool calling, checkpointing, human approvals |
+| Retrieval & evaluation | RAG, pgvector, ChromaDB, hybrid retrieval, Precision@K, MRR |
+| Reliability | RBAC, prompt-injection defenses, audit trails, Docker sandboxing, retries |
+| Full stack | Python, FastAPI, JavaScript, TypeScript, Next.js, React, Node.js |
+| Data & delivery | PostgreSQL, MongoDB, Redis, pytest, Docker, Git |
+
+## GitHub Activity
+
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=prakashramav&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=BC8CFF" alt="GitHub statistics" />
@@ -193,22 +93,7 @@ I'm a Computer Science undergraduate focused on **Agentic AI Engineering, Genera
   <img width="70%" src="https://streak-stats.demolab.com?user=prakashramav&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=BC8CFF&currStreakLabel=58A6FF" alt="GitHub contribution streak" />
 </div>
 
-## 🐍 Contribution Snake
+## Connect
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prakashramav/prakashramav/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prakashramav/prakashramav/output/github-snake.svg" />
-    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/prakashramav/prakashramav/output/github-snake.svg" />
-  </picture>
-</div>
+[Portfolio](https://arjun-prakash.vercel.app/) · [LinkedIn](https://linkedin.com/in/prakashramavath) · [LeetCode](https://leetcode.com/u/ArjunRathod01/)
 
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="mailto:ramavathprakash83@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/prakashramavath"><img src="https://img.shields.io/badge/LinkedIn-Prakash%20Ramavath-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/ArjunRathod01/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E40C9,100:0D1117&height=100&section=footer" alt="Animated footer" />
-</div>
